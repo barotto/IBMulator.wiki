@@ -6,23 +6,23 @@ Methods and descriptions taken from a document titled "Processor Identification"
 
 
 ## SUMMARY
-* [EFLAGS Register](#EFLAGS Register)
-* PUSH SP Instruction
-* Shift and Rotate Instructions
-* MUL Instruction
-* AAD (ASCII Adjust before Division) Instruction
-* PUSHA Instruction
-* POP CS Trick
-* Word Write
-* Multi-Prefix Intructions
-* SGDT/SIDT instructions
-* ID Register
-* Cyrix DIR
-* CPUID Instruction
-* Invalid-Opcode Exception Handler (INT6)
-* Instruction Prefetch Queue
-* CPU identification algorithm
-* CR0 Register - Bit 4
+* [EFLAGS Register](#eflags-register)
+* [PUSH SP Instruction](#push-sp-instruction)
+* [Shift and Rotate Instructions](#shift-and-rotate-instructions)
+* [MUL Instruction](#mul-instruction)
+* [AAD (ASCII Adjust before Division) Instruction](#aad-ascii-adjust-before-division-instruction)
+* [PUSHA Instruction](#pusha-instruction)
+* [POP CS Trick](#pop-cs-trick)
+* [Word Write](#word-write)
+* [Multi-Prefix Intructions](#multi-prefix-intructions)
+* [SGDT/SIDT instructions](#sgdt-sidt-instructions)
+* [ID Register](#id-register)
+* [Cyrix DIR](#cyrix-dir)
+* [CPUID Instruction](#cpuid-instruction)
+* [Invalid-Opcode Exception Handler (INT6)](#invalid-opcode-exception-handler-int6)
+* [Instruction Prefetch Queue](#instruction-prefetch-queue)
+* [CPU identification algorithm](#cpu-identification-algorithm)
+* [CR0 Register - Bit 4)(#cr0-register-bit-4)
 
 
 ## EFLAGS Register
