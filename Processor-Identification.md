@@ -12,7 +12,7 @@ Methods and descriptions taken from a document titled "Processor Identification"
 * [POP CS Trick](#pop-cs-trick)
 * [Word Write](#word-write)
 * [Multi-Prefix Intructions](#multi-prefix-intructions)
-* [SGDT/SIDT instructions](#sgdtsidt-instructions)
+* [SGDT and SIDT instructions](#sgdtsidt-instructions)
 * [ID Register](#id-register)
 * [Cyrix DIR](#cyrix-dir)
 * [CPUID Instruction](#cpuid-instruction)
