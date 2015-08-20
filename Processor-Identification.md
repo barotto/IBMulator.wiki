@@ -6,7 +6,7 @@ Methods and descriptions taken from a document titled "Processor Identification"
 
 
 ## SUMMARY
-* EFLAGS Register
+* [EFLAGS Register](#EFLAGS Register)
 * PUSH SP Instruction
 * Shift and Rotate Instructions
 * MUL Instruction
