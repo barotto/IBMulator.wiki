@@ -1,9 +1,6 @@
-# Processor Identification
-
 How to distinguish between older 80486 and lower processors by checking for known behaviours. Those behaviours must be correctly emulated in order to create a functional emulator.
 
 Methods and descriptions taken from a document titled "Processor Identification" by Chris Dragan & Chili, except the SGDT method, which was descovered by me debugging IBMulator.
-
 
 ## SUMMARY
 * [EFLAGS Register](#eflags-register)
@@ -15,14 +12,14 @@ Methods and descriptions taken from a document titled "Processor Identification"
 * [POP CS Trick](#pop-cs-trick)
 * [Word Write](#word-write)
 * [Multi-Prefix Intructions](#multi-prefix-intructions)
-* [SGDT/SIDT instructions](#sgdt-sidt-instructions)
+* [SGDT/SIDT instructions](#sgdtsidt-instructions)
 * [ID Register](#id-register)
 * [Cyrix DIR](#cyrix-dir)
 * [CPUID Instruction](#cpuid-instruction)
 * [Invalid-Opcode Exception Handler (INT6)](#invalid-opcode-exception-handler-int6)
 * [Instruction Prefetch Queue](#instruction-prefetch-queue)
 * [CPU identification algorithm](#cpu-identification-algorithm)
-* [CR0 Register - Bit 4)(#cr0-register-bit-4)
+* [CR0 Register - Bit 4](#cr0-register-bit-4)
 
 
 ## EFLAGS Register
