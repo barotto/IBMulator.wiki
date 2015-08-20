@@ -2,7 +2,7 @@ How to distinguish between older 80486 and lower processors by checking for know
 
 Methods and descriptions taken from a document titled "Processor Identification" by Chris Dragan & Chili, except the SGDT method, which was descovered by me debugging IBMulator.
 
-### EFLAGS Register
+## EFLAGS Register
 On old pre-286 CPUs, bits 12 through 15 of the FLAGS register are always set, so we can  check for this type of processor, in opposition to newer ones, by attempting to clear those bits:
 ```asm
 	pushf
@@ -54,3 +54,30 @@ To find out  if it is a 486 or a  newer processor we'll try  to set the AC flag 
 	jnz	_is_a_486_or_higher
 ```
 And finally to	check if we're in an  old 486 or in a  new 486 and other  newer processors  (i.e. Pentium),  we'll try to toggle  the ID flag (bit 21)  which indicates the presence of a processor that supports the CPUID instruction.
+
+## PUSH SP Instruction
+Before the 286, processors implemented the "PUSH SP" instruction in a different way,  updating the stack  pointer before  the value  of SP  is pushed  onto the stack,	unlike newer processors  which push the value  of the SP register as it existed before	the instruction  was executed  (both in  real and  virtual-8086 modes).
+
+    Older CPUs        286+
+    {                 {
+        SP = SP - 2       TEMP = SP
+        SS:SP = SP        SP = SP - 2
+    }                     SS:SP = TEMP
+                      }
+
+(credit for the PUSH SP algorithm representation goes to Robert Collins)
+
+So all	one has to  do is see if  the values of  the SP register  are different before and after the PUSH SP:
+```asm
+	push	sp
+	pop	ax
+	cmp	ax, sp		; check if SP values differ
+	je	_is_a_286_or_higher
+	jne	_is_an_older_cpu
+```
+Note - If you want  the same result  on all processors,  use the following code instead of a PUSH SP instruction:
+```asm
+	push	bp
+	mov	bp, sp
+	xchg	bp, [bp]
+```
