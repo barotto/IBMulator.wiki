@@ -19,7 +19,7 @@ Methods and descriptions taken from a document titled "Processor Identification"
 * [Invalid-Opcode Exception Handler (INT6)](#invalid-opcode-exception-handler-int6)
 * [Instruction Prefetch Queue](#instruction-prefetch-queue)
 * [CPU identification algorithm](#cpu-identification-algorithm)
-* [CR0 Register - Bit 4](#cr0-register-bit-4)
+* [CR0 Register - Bit 4](#cr0-register---bit-4)
 
 
 ## EFLAGS Register
