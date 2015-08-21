@@ -34,7 +34,7 @@ This is a list of tested programs and their emulation state.
 	PC-DOS 4.0
 	Norton Utilities 4.5
 
-## Have some problems
+## Working with some problems
 	F-14 Tomcat *   (issue #11)
 	Populous        (issue #11)
 	The Rocketeer * (issue #9)
