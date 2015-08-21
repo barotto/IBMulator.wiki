@@ -25,15 +25,30 @@ When setup is complete, be sure to set bit 7 of port hex 94.
 
 The Extended mode option of the parallel port is selected through Programmable Option Select. With the system board in Setup, the Extended mode is selected by writing a O to bit 7 of I/O address hex 0102.
 
-bit 4: enable LPT
+bit 4: 1=parallel port enabled
 
 **COM serial port**  
 bit 2: 1=serial port enabled  
 bit 3: COM port address. 1=COM1, 0=COM3 (always 1 on model 2011)
 
 ## System Board POS Register 3 (Hex 103)
-**HDD**  
 bit 3: 1=HDD enabled  
 set to 1 before reading port 320 to check if HDD adapter responds (F000:4684)  
 set to 0 if port 91h returns 0 after reading port 320. (F000:45A5)
 
+## System Board POS Register 4 (Hex 104)
+(from Tech Ref. 3-157 p.227)  
+With the system board in setup, the system board memory can be disabled by writing port address hex 104 as shown in the following figure.  
+
+	Bits  Function                  Hex Range
+	7-5   Reserved
+	4     Enable Fifth 128KB Bank   080000 - 09FFFF
+	3     Enable Fourth 128KB Bank  060000 - 07FFFF
+	2     Enable Third 128KB Bank   040000 - 05FFFF
+	1     Enable Second 128KB Bank  020000 - 03FFFF
+	0     Enable First 128KB Bank   000000 - O1FFFF
+
+## System Board POS Register 5 (Hex 105)
+bit 3: memory timing
+
+At boot bit 3 is 1. If memory test fails then POST clear bit 3 to 0 and repeats from POST 0Eh. If memory test fails again then POST emits the appropriate error code.
