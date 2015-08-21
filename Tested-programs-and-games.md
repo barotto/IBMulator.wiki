@@ -35,6 +35,6 @@ This is a list of tested programs and their emulation state.
 	Norton Utilities 4.5
 
 ## Have some problems
-	F-14 Tomcat *
-	Populous
-	The Rocketeer *
+	F-14 Tomcat *   (issue #11)
+	Populous        (issue #11)
+	The Rocketeer * (issue #9)
