@@ -4,7 +4,7 @@ This is a list of tested programs and their emulation state.
 
 ## Working
 	Another World
-	Civilization
+	Sid Meier's Civilization
 	Clive Barker's Nightbreed: The Action Game
 	Commander Keen: Keen Dreams
 	Elite
@@ -13,16 +13,16 @@ This is a list of tested programs and their emulation state.
 	F-15 Strike Eagle II
 	Galleons of Glory: The Secret Voyage of Magellan *
 	Indianapolis 500: The Simulation
-	Ivan "Ironman" Stewart's Super Off Road
+	Ivan 'Ironman' Stewart's Super Off Road
 	Jetfighter: the Adventure
 	Jetfighter II
-	King's Quest V *
+	King's Quest V: Absence Makes the Heart Go Yonder! *
 	Prince of Persia *
-	Silpheed *
-	Space Quest IV *
+	Silpheed (PS/1 version) *
+	Space Quest IV: Roger Wilco and the Time Rippers *
 	The Secret of Monkey Island
 	Wing Commander
-	Xenon 2
+	Xenon 2: Megablast
 
 	CheckIt 3.0
 	CheckIt 4.1
