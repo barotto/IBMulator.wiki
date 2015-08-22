@@ -32,6 +32,7 @@ bit 2: 1=serial port enabled
 bit 3: COM port address. 1=COM1, 0=COM3 (always 1 on model 2011)
 
 ## System Board POS Register 3 (Hex 103)
+bit 0,1: something related to RAM (see F000:0FB4)
 bit 3: 1=HDD enabled  
 set to 1 before reading port 320 to check if HDD adapter responds (F000:4684)  
 set to 0 if port 91h returns 0 after reading port 320. (F000:45A5)
