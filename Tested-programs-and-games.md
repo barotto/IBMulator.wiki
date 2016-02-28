@@ -31,8 +31,9 @@ This is a list of tested programs and their emulation state.
 	MS Windows 3.0
 	MS Windows 3.1
 	MS Works 2.0 for DOS
-	PC-DOS 4.0
 	Norton Utilities 4.5
+	PC-DOS 4.0
+	Spinrite 2 v1.1
 
 ## Working with some problems
 	F-14 Tomcat *   (issue #11)
