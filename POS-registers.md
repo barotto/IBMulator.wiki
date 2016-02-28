@@ -32,6 +32,7 @@ bit 2: 1=serial port enabled
 bit 3: COM port address. 1=COM1, 0=COM3 (always 1 on model 2011)
 
 ## System Board POS Register 3 (Hex 103)
+(undocumented)
 bit 0,1: something related to RAM (see F000:0FB4)  
 bit 3: 1=HDD enabled  
 set to 1 before reading port 320 to check if HDD adapter responds (F000:4684)  
@@ -50,6 +51,7 @@ With the system board in setup, the system board memory can be disabled by writi
 	0     Enable First 128KB Bank   000000 - O1FFFF
 
 ## System Board POS Register 5 (Hex 105)
+(undocumented)
 bit 3: memory timing
 
 At boot bit 3 is 1. If memory test fails then POST clear bit 3 to 0 and repeats from POST 0Eh. If memory test fails again then POST emits the appropriate error code.
