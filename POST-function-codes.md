@@ -1,4 +1,4 @@
-This is the list of POST codes of the PS/1 model 2011.
+This is the list of POST function codes of the PS/1 model 2011. They are emitted on I/O ports 190h and 3BCh (the parallel port).
 
 	01 = CPU flag and register tested
 	02 = BIOS ROM 8bit checksum
