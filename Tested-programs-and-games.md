@@ -17,9 +17,11 @@ This is a list of tested programs and their emulation state.
 	Jetfighter: the Adventure
 	Jetfighter II
 	King's Quest V: Absence Makes the Heart Go Yonder! *
+	Mach 3
 	Prince of Persia *
 	Silpheed (PS/1 version) *
 	Space Quest IV: Roger Wilco and the Time Rippers *
+	Star Control
 	The Secret of Monkey Island
 	Wing Commander
 	Xenon 2: Megablast
