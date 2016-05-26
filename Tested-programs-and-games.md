@@ -4,25 +4,31 @@ This is a list of tested programs and their emulation state.
 
 ## Working
 	Another World
+	The Bard's Tale III: Thief of Fate
 	Sid Meier's Civilization
 	Clive Barker's Nightbreed: The Action Game
 	Commander Keen: Keen Dreams
 	Elite
 	Eye of the Beholder
 	Eye of the Beholder II
+	F-14 Tomcat
 	F-15 Strike Eagle II
 	Galleons of Glory: The Secret Voyage of Magellan *
+	Hard Nova
 	Indianapolis 500: The Simulation
 	Ivan 'Ironman' Stewart's Super Off Road
 	Jetfighter: the Adventure
 	Jetfighter II
 	King's Quest V: Absence Makes the Heart Go Yonder! *
+	Links: The Challenge of Golf
 	Mach 3
+	Populous
 	Prince of Persia *
 	Silpheed (PS/1 version) *
 	Space Quest IV: Roger Wilco and the Time Rippers *
 	Star Control
 	The Secret of Monkey Island
+	Where in the World is Carmen Sandiego? (Deluxe Edition)
 	Wing Commander
 	Xenon 2: Megablast
 
@@ -38,6 +44,4 @@ This is a list of tested programs and their emulation state.
 	Spinrite 2 v1.1
 
 ## Working with some problems
-	F-14 Tomcat *   (issue #11)
-	Populous        (issue #11)
 	The Rocketeer * (issue #9)
