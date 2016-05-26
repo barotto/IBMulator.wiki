@@ -7,7 +7,6 @@
 * Daryl F. Gates Police Quest: Open Season, 1993, Sierra On-Line, Inc.
 * F-14 Tomcat, 1990, Activision, Inc., Activision, Inc.
 * Freddy Pharkas: Frontier Pharmacist, 1993, Sierra On-Line, Inc.
-* Hard Nova, 1990, Electronic Arts, Inc.
 * Hare Raising Havoc, 1991, Walt Disney Computer Software, Inc.
 * Headline Harry and The Great Paper Race, 1991, Davidson & Associates, Inc.
 * Heart of China, 1991, Sierra On-Line, Inc.
