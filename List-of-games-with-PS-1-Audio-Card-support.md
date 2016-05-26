@@ -1,6 +1,5 @@
 * Aces of the Pacific, 1992, Sierra On-Line, Inc.
 * Aces Over Europe, 1993, Sierra On-Line, Inc.
-* The Bard's Tale III: Thief of Fate, 1990, Electronic Arts, Inc.
 * BattleTech: The Crescent Hawks' Revenge, 1990, Infocom, Inc.
 * Bush Buck: Global Treasure Hunter, 1991, Activision (UK) Limited
 * Castle of Dr. Brain, 1991, Sierra On-Line, Inc.
@@ -24,9 +23,6 @@
 * Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work, 1991, Sierra On-Line, Inc.
 * Leisure Suit Larry 6: Shape Up or Slip Out!, 1993, Sierra On-Line, Inc.
 * Leisure Suit Larry: Triple Pack, 1990, Sierra On-Line, Inc.
-* Links: Championship Course - Bighorn, 1994, Access Software, Inc.
-* Links: Championship Course - Mauna Kea, 1992, Access Software, Inc.
-* Links: The Challenge of Golf, 1990, Access Software, Inc.
 * Lost Secret of the Rainforest, 1993, Sierra On-Line, Inc.
 * Lots -o- $lot$, 1991, Capstone Software
 * The Manhole: New and Enhanced, 1992, Activision Publishing, Inc.
@@ -50,7 +46,7 @@
 * Sargon V: World Class Chess, 1991, Activision, Inc.
 * Shanghai II: Dragon's Eye, 1990, Activision, Inc.
 * Sid & Al's Incredible Toons, 1993, Sierra On-Line, Inc.
-* Silpheed, 1989, Sierra On-Line, Inc.
+* Silpheed (PS/1 version 3.2), 1989, Sierra On-Line, Inc.
 * Space Quest (Collector's Edition), 1994, Sierra On-Line, Inc.
 * Space Quest IV: Roger Wilco and the Time Rippers, 1991, Sierra On-Line, Inc.
 * Space Quest V: The Next Mutation, 1993, Sierra On-Line, Inc.
