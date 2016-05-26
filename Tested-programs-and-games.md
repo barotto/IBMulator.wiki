@@ -5,20 +5,20 @@ This is a list of tested programs and their emulation state.
 ## Working
 	Another World / Out of This World
 	Bard's Tale III: Thief of Fate, The
-	BattleTech: The Crescent Hawks' Revenge
+	BattleTech: The Crescent Hawks' Revenge *
 	Civilization, Sid Meier's
 	Commander Keen: Keen Dreams
 	Elite
 	Eye of the Beholder
 	Eye of the Beholder II
-	F-14 Tomcat
+	F-14 Tomcat *
 	F-15 Strike Eagle II
 	Galleons of Glory: The Secret Voyage of Magellan *
 	Hard Nova
 	Indianapolis 500: The Simulation
 	Jetfighter: the Adventure
 	Jetfighter II
-	Joe Montana Football
+	Joe Montana Football *
 	King's Quest V: Absence Makes the Heart Go Yonder! *
 	Links: The Challenge of Golf
 	Mach 3
