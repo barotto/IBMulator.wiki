@@ -3,10 +3,10 @@ This is a list of tested programs and their emulation state.
 (* supports the PS/1 Audio Card)
 
 ## Working
-	Another World
-	The Bard's Tale III: Thief of Fate
-	Sid Meier's Civilization
-	Clive Barker's Nightbreed: The Action Game
+	Another World / Out of This World
+	Bard's Tale III: Thief of Fate, The
+	BattleTech: The Crescent Hawks' Revenge
+	Civilization, Sid Meier's
 	Commander Keen: Keen Dreams
 	Elite
 	Eye of the Beholder
@@ -16,18 +16,20 @@ This is a list of tested programs and their emulation state.
 	Galleons of Glory: The Secret Voyage of Magellan *
 	Hard Nova
 	Indianapolis 500: The Simulation
-	Ivan 'Ironman' Stewart's Super Off Road
 	Jetfighter: the Adventure
 	Jetfighter II
+	Joe Montana Football
 	King's Quest V: Absence Makes the Heart Go Yonder! *
 	Links: The Challenge of Golf
 	Mach 3
+	Nightbreed: The Action Game, Clive Barker's
 	Populous
 	Prince of Persia *
+	Secret of Monkey Island, The
 	Silpheed (PS/1 version) *
 	Space Quest IV: Roger Wilco and the Time Rippers *
 	Star Control
-	The Secret of Monkey Island
+	Super Off Road, Ivan 'Ironman' Stewart's
 	Where in the World is Carmen Sandiego? (Deluxe Edition)
 	Wing Commander
 	Xenon 2: Megablast
