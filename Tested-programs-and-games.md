@@ -29,6 +29,7 @@ This is a list of tested programs and their emulation state.
 	Nightbreed: The Action Game, Clive Barker's
 	Populous
 	Prince of Persia *
+	Pro Tennis Tour
 	Quest for Glory II: Trial by Fire *
 	Red Baron *
 	Secret of Monkey Island, The
