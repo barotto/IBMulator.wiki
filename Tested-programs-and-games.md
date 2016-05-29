@@ -6,6 +6,8 @@ This is a list of tested programs and their emulation state.
 	Another World / Out of This World
 	Bard's Tale III: Thief of Fate, The
 	BattleTech: The Crescent Hawks' Revenge *
+	Bush Buck: Global Treasure Hunter
+	Castle of Dr. Brain *
 	Civilization, Sid Meier's
 	Commander Keen: Keen Dreams
 	Elite
@@ -20,6 +22,8 @@ This is a list of tested programs and their emulation state.
 	Jetfighter II
 	Joe Montana Football *
 	King's Quest V: Absence Makes the Heart Go Yonder! *
+	Leisure Suit Larry 1: In the Land of the Lounge Lizards *
+	Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work *
 	Links: The Challenge of Golf
 	Mach 3
 	Nightbreed: The Action Game, Clive Barker's
@@ -47,6 +51,7 @@ This is a list of tested programs and their emulation state.
 	Norton Utilities 4.5
 	PC-DOS 4.0
 	Spinrite 2 v1.1
+	Superscape VGA Benchmark v1.0
 
 ## Working with some problems
 	The Rocketeer * (issue #9)
