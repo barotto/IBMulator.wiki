@@ -29,7 +29,8 @@ bit 4: 1=parallel port enabled
 
 **COM serial port**  
 bit 2: 1=serial port enabled  
-bit 3: COM port address. 1=COM1, 0=COM3 (always 1 on model 2011)
+bit 3: COM port address. 1=COM1 (port 3F8h, irq 4), 0=COM2 (port 2F8h, irq 3) 
+       fixed to 1 on model 2011
 
 ## System Board POS Register 3 (Hex 103)
 (undocumented)  
