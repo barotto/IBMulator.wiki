@@ -1,6 +1,6 @@
 How to distinguish between older 80486 and lower processors by checking for known behaviours. Those behaviours must be correctly emulated in order to create a functional emulator.
 
-Methods and descriptions taken from a document titled "Processor Identification" by Chris Dragan & Chili, except the SGDT method, which was descovered by me debugging IBMulator.
+Methods and descriptions taken from a document titled "Processor Identification" by Chris Dragan & Chili, except POPAD Bug and the SGDT method, which was descovered by me debugging IBMulator.
 
 ## SUMMARY
 * [EFLAGS Register](#eflags-register)
