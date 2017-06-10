@@ -290,17 +290,16 @@ carry_on:
 This method is used by Windows 3.0 to check if  it's running on a 286 or a 386.
 The 80386 16-bit forms of the SGDT / SIDT  instructions are compatible with the 
 80286, if the value in the upper eight bits is not referenced. The 80286 stores 
-1's  in these upper bits,  whereas the  80386  stores 0's  if  the operand-size 
-attribute is 16 bits. These bits were specified as undefined by the SGDT / SIDT 
+1's  in these upper bits. These bits were specified as undefined by the SGDT / SIDT 
 instructions in the iAPX 286 Programmer's Reference Manual. 
 The following instructions are taken from Windows 3.0's KERNEL.EXE:
 ```asm
 	sgdt	fword ptr [bp-4]
-	cmp		byte ptr [bp+1], 0FFh
-	jz		_is_a_286
+	cmp	byte ptr [bp+1], 0FFh
+	jz	_is_a_286
 	; _is_a_386_or_higher
 ```
-
+Please note that, on any 32-bit CPU, SGDT/SIDT instructions ignore any operand size prefixes and always store full 32 bits of base address. Intel documentation on the other hand states that with 16-bit operand size, SGDT/SIDT stores 24 bits of the base address and the 4th byte is zeroed, and while using 32-bit operand size, all 32 bits of the base address are stored.
 
 ## ID Register
 Beginning  with the 80386 processor,  Intel included  a so-called  ID register,
