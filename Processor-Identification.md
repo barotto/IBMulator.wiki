@@ -10,6 +10,7 @@ Methods and descriptions taken from a document titled "Processor Identification"
 * [AAD (ASCII Adjust before Division) Instruction](#aad-ascii-adjust-before-division-instruction)
 * [PUSHA Instruction](#pusha-instruction)
 * [POP CS Trick](#pop-cs-trick)
+* [POPAD Bug](#popad-bug)
 * [Word Write](#word-write)
 * [Multi-Prefix Intructions](#multi-prefix-intructions)
 * [SGDT and SIDT instructions](#sgdtsidt-instructions)
@@ -236,6 +237,24 @@ Note that, again, the carry flag must be cleared before execution of this test.
 Also,  just a reminder that this is to be used when you know that the processor
 is not a 186 or above but an older one.
 
+## POPAD Bug
+If either POPA or POPAD is followed by an instruction which uses an
+effective address calculation consisting of a base register and another
+register other than (E)AX as an index, the contents of (E)AX is corrupted.
+
+Also, if POPA or POPAD in 16-bit mode is followed by an instruction which
+uses an effective address using EAX as a base or index, the CPU will hang.
+
+```asm
+    cli
+    mov ax,1234h     ; loaded AX with any nonzero value
+    pusha            ; push the value on to the stack, use push all
+    popa             ; then pop back again
+    mov bl,[bx+si]   ; base-index addressing mode
+    sti
+```
+If this piece of code is excuted on a 386DX (or some 386SX), the AX register
+value will be ZERO, but on a 80486 or later CPU, it will be 1234h.
 
 ## Word Write
 On the 8086/88 (+ V20/V30),  when a word write is performed at offset 0ffffh in
