@@ -46,13 +46,13 @@ This is a list of tested programs and their emulation state.
 	CheckIt 4.1
 	MS-DOS 6.0
 	MS Windows 2.11
-	MS Windows 3.0
-	MS Windows 3.1
 	MS Works 2.0 for DOS
 	Norton Utilities 4.5
-	PC-DOS 4.0
+	PC-DOS 4.01
 	Spinrite 2 v1.1
 	Superscape VGA Benchmark v1.0
 
 ## Working with some problems
-	The Rocketeer * (issue #9)
+	MS Windows 3.0 (386 mode bug, see issue #19)
+	MS Windows 3.1 (386 mode bug, see issue #20)
+	The Rocketeer * (issue #9, fixed on master branch)
