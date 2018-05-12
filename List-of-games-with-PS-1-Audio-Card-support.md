@@ -1,11 +1,13 @@
+* A-10 Tank Killer (v1.5), 1991, Dynamix, Inc.
 * Aces of the Pacific, 1992, Sierra On-Line, Inc.
 * Aces Over Europe, 1993, Sierra On-Line, Inc.
 * BattleTech: The Crescent Hawks' Revenge, 1990, Infocom, Inc.
 * Bush Buck: Global Treasure Hunter, 1991, Activision (UK) Limited
 * Castle of Dr. Brain, 1991, Sierra On-Line, Inc.
 * Conquests of the Longbow: The Legend of Robin Hood, 1991, Sierra On-Line, Inc.
-* Daryl F. Gates Police Quest: Open Season, 1993, Sierra On-Line, Inc.
+* The Dagger of Amon Ra, 1992, Sierra On-Line, Inc.
 * F-14 Tomcat, 1990, Activision, Inc., Activision, Inc.
+* Follow the Reader, 1992, Walt Disney Computer Software, Inc.
 * Freddy Pharkas: Frontier Pharmacist, 1993, Sierra On-Line, Inc.
 * Hare Raising Havoc, 1991, Walt Disney Computer Software, Inc.
 * Headline Harry and The Great Paper Race, 1991, Davidson & Associates, Inc.
@@ -31,22 +33,20 @@
 * Mixed Up Fairy Tales, 1991, Sierra On-Line, Inc.
 * Monte Carlo Baccarat, 1991, Capstone Software
 * Pepper's Adventures in Time, 1993, Sierra On-Line, Inc.
-* PlayMaker Football, 1991, Brøderbund Software, Inc.
 * Police Quest 3: The Kindred, 1991, Sierra On-Line, Inc.
 * Police Quest: In Pursuit of the Death Angel, 1992, Sierra On-Line, Inc.
 * Prince of Persia, 1990, Brøderbund Software, Inc.
 * Prince of Persia 2: The Shadow & The Flame, 1993, Brøderbund Software, Inc.
-* Quest for Glory II: Trial by Fire, 1990, Sierra On-Line, Inc.
 * Quest for Glory I: So You Want To Be A Hero, 1992, Sierra On-Line, Inc.
-* Red Baron, 1990, Kixx, Sierra On-Line, Inc.
-* Rise of the Dragon, 1990, Sierra On-Line, Inc.
+* Quest for Glory II: Trial by Fire, 1990, Sierra On-Line, Inc.
+* Red Baron, 1990, Sierra On-Line, Inc.
 * Roberta Williams' Mixed-Up Mother Goose, 1991, Sierra On-Line, Inc.
 * The Rocketeer, 1991, Walt Disney Computer Software, Inc.
 * Sargon V: World Class Chess, 1991, Activision, Inc.
 * Shanghai II: Dragon's Eye, 1990, Activision, Inc.
 * Sid & Al's Incredible Toons, 1993, Sierra On-Line, Inc.
 * Silpheed (PS/1 version 3.2), 1989, Sierra On-Line, Inc.
-* Space Quest (Collector's Edition), 1994, Sierra On-Line, Inc.
+* Space Quest I: Roger Wilco in the Sarien Encounter, 1991, Sierra On-Line, Inc.
 * Space Quest IV: Roger Wilco and the Time Rippers, 1991, Sierra On-Line, Inc.
 * Space Quest V: The Next Mutation, 1993, Sierra On-Line, Inc.
 * Stunt Island, 1992, Walt Disney Computer Software, Inc.
