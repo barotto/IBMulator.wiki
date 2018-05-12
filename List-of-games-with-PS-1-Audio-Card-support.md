@@ -9,6 +9,7 @@
 * F-14 Tomcat, 1990, Activision, Inc., Activision, Inc.
 * Follow the Reader, 1992, Walt Disney Computer Software, Inc.
 * Freddy Pharkas: Frontier Pharmacist, 1993, Sierra On-Line, Inc.
+* Galleons of Glory: The Secret Voyage of Magellan, 1990, Brøderbund Software, Inc.
 * Hare Raising Havoc, 1991, Walt Disney Computer Software, Inc.
 * Headline Harry and The Great Paper Race, 1991, Davidson & Associates, Inc.
 * Heart of China, 1991, Sierra On-Line, Inc.
