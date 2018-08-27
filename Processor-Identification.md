@@ -5,6 +5,12 @@ Methods and descriptions taken from a document titled "Processor Identification"
   - POPAD Bug
   - NexGen 586 (https://people.freebsd.org/%7Ekato/cpuident.html)
 
+Diagnostic programs that use various detection methods:
+  - AGSI SysInfo
+  - PC CHECK v3.03
+  - CheckIt v3/v4
+  - Landmark System Speed Test v6.00
+
 ## SUMMARY
 * [EFLAGS Register](#eflags-register)
 * [PUSH SP Instruction](#push-sp-instruction)
