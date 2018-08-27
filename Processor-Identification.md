@@ -1,6 +1,9 @@
 How to distinguish between older 80486 and lower processors by checking for known behaviours. Those behaviours must be correctly emulated in order to create a functional emulator.
 
-Methods and descriptions taken from a document titled "Processor Identification" by Chris Dragan & Chili, except POPAD Bug and the SGDT method, which was descovered by me debugging IBMulator.
+Methods and descriptions taken from a document titled "Processor Identification" by Chris Dragan & Chili, except:
+  - SGDT and SIDT instructions (discovered by me debugging IBMulator)
+  - POPAD Bug
+  - NexGen 586 (https://people.freebsd.org/%7Ekato/cpuident.html)
 
 ## SUMMARY
 * [EFLAGS Register](#eflags-register)
@@ -21,7 +24,7 @@ Methods and descriptions taken from a document titled "Processor Identification"
 * [Instruction Prefetch Queue](#instruction-prefetch-queue)
 * [CPU identification algorithm](#cpu-identification-algorithm)
 * [CR0 Register - Bit 4](#cr0-register---bit-4)
-
+* [Identify NexGen 586](#identify-nexgen-586)
 
 ## EFLAGS Register
 On old pre-286 CPUs,  bits 12 through 15 of the FLAGS register are always  set,
@@ -806,3 +809,16 @@ forced to set or not.
 ```
 Note that I'm not  sure if this can safelly/trustfully  be done under protected
 mode!
+
+## Identify NexGen 586
+The NexGen 586 does not have AC bit of EFLAGS because it had designed the chip to be an 80386 clone. NexGen 586 can be distinguished from i80386 by following code:  
+```asm
+        mov    eax, 0x5555
+        mov    ecx, 2
+        xor    edx, edx
+        clc
+        div    ecx
+        jz     you_have_NexGen_586
+        jmp    you_have_i80386
+```
+If you set ZF=1 and then execute a divide instruction with a nonzero remainder, if ZF changes the CPU is an Intel CPU, else is the NexGen 5x86.
