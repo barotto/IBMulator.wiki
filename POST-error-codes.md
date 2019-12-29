@@ -1,3 +1,5 @@
+IBM PS/1 2011 and 2121 POST error codes:
+
     101  = Interrupt failure
     102  = Timer failure
     103  = Timer interrupt failure
