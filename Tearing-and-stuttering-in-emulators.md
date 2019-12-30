@@ -16,9 +16,16 @@ This kind of tearing can be fixed with an intermediate buffer that is updated
 by the emulation thread only after the VGA image is fully rendered. This will
 add some latency.
 
+[[images/tearing.png]]
+
+This method can be enabled in IBMulator with the `[program]:double_buffer` ini option.
+
 Another approach would be synchronizing the emulation and GUI threads and
 update the VGA image only at display end, when it's fully rendered. This method
 could introduce other problems that manifest themselves with lag and stuttering.
+
+Thread synchronization can be enabled in IBMulator with the `[program]:threads_sync`
+ini option, which is deprecated in favor of `[program]:double_buffer`.
 
 Yet another "solution" would be using a per-frame VGA rendering algorithm, where
 the full image is rendered only at display end, but many DOS games and demos
@@ -40,7 +47,8 @@ Some O.S. disable v-sync and/or triple-buffering when the program is put in full
 screen mode, so you can potentially suffer from screen tearing, unless you
 explicitly enable v-sync in the program's options.
 
-V-sync adds input latency.
+V-sync can be enabled in IBMulator with the `[program]:vsync` ini option.
+When enabled it will add input latency.
 
 With a sufficiently high frame rate (thousands of FPS) screen tearing amount
 (the distance between two frames) is almost always less than a pixel and so
