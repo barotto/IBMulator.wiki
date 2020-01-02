@@ -58,22 +58,42 @@ A possible definitive and optimal solution would be using an Adaptive Sync
 monitor. Unfortunately I can't verify nor implement this solution in IBMulator
 as I don't possess an Adaptive Sync monitor at this time.
 
-### Video stuttering
+### Frame judder
 
-This happens when your monitor refresh rate is different from the emulated VGA
+This happens when some frames are repeated at regular intervals, eg:
+```
+1 2 3 3 4 5 6 6 7 8 9 9 ...
+```
+
+It is caused by your monitor refresh rate not being the same as the emulated VGA
 refresh rate, which is almost always the case.
 
 It can be mitigated by a multi-buffered approach with some kind of frame
-blending, which is generally the technique used by video players. Unfortunately
+blending, which is a technique used by some video players. Unfortunately
 this method is difficult to use on real-time interactive applications like
 emulators as it would introduce lag.
 
 The only real solution would be an Adaptive Sync monitor. Unfortunately I don't
 have such a monitor so I can't implement this solution in IBMulator.
 
-### Input stuttering
+### Video stuttering
 
-This is something I'm still investigating. Under Windows 10 the mouse pointer
-in the guest OS has jerky movements, while under Linux it's smooth as silk.
-Current hypotheses: events flooding and/or Windows collapsing mouse motion
-events in the event queue if the program doesn't process them fast enough.
+Video stuttering is when some frame of animation are missing, while some are repeated. For example:
+```
+1 2 3 4 4 4 7 8 9 9 11 ...
+```
+
+Assuming the emulator is well programmed, stuttering is usually caused by the GUI thread not being fast enough, maybe because your PC's GPU cannot keep up with some shader.
+
+It can also happen when the emulated CPU cannot keep up with the emulated DOS program, in which case the solution could be increasing the emulated CPU's frequency (beware of emulation stuttering though).
+
+### Emulation stuttering
+
+Emulation stuttering is when the Machine emulation thread is not fast enough.
+
+It manifests itself with:
+
+1. unevenly repeated frames of animation, for example: ` 1 2 3 4 4 5 6 6 7 8 9 9 9 ... `
+2. audio crackling
+
+You can solve this problem lowering the emulated CPU frequency and/or upgrading your PC.
