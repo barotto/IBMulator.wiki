@@ -60,23 +60,23 @@ as I don't possess an Adaptive Sync monitor at this time.
 
 ### Frame judder
 
-This happens when some VGA frames are repeated at regular intervals, eg:
+This happens when some VGA frames are repeated at regular intervals (frame doubling), eg:
 ```
 1 2 3 3 4 5 6 6 7 8 9 9 ...
 ```
-or are skipped, again at regular intervals:
+or are skipped, again at regular intervals (frame dropping):
 ```
-1 2 4 5 7 8 10 11 ...
+1 2 x 4 5 x 7 8 x 10 11 ...
 ```
 
-It is caused by your monitor refresh rate not being the same as the emulated VGA
+It is caused by your monitor refresh rate not being exactly the same as the emulated VGA
 refresh rate (faster in the former example, slower in the latter),
 which is usually the case.
 
 It can be mitigated by a multi-buffered approach with some kind of frame
-blending, which is a technique used by some video players. Unfortunately
+interpolation, which is a technique used by some video players. Unfortunately
 this method is difficult to use on real-time interactive applications like
-emulators as it would introduce lag.
+emulators as it would introduce a substantial amount of lag.
 
 The only real solution would be an Adaptive Sync monitor. Unfortunately I don't
 have such a monitor so I can't implement this solution in IBMulator.
@@ -85,7 +85,7 @@ have such a monitor so I can't implement this solution in IBMulator.
 
 Video stuttering is when some frame of animation are missing at irregular intervals. For example:
 ```
-1 2 3 7 8 11 12 14 16 ...
+1 2 3 x x x 7 8 x x 11 12 x 14 x 16 ...
 ```
 
 Assuming the emulator is well programmed, stuttering is usually caused by the GUI thread not being fast enough, maybe because your PC's GPU cannot keep up with some shader.
@@ -98,7 +98,12 @@ Emulation stuttering is when the Machine emulation thread is not fast enough.
 
 It manifests itself with:
 
-1. unevenly repeated frames of animation, for example: ` 1 2 3 4 4 5 6 6 7 8 9 9 9 ... `
+1. unevenly repeated frames of animation, for example: 
+
+```
+1 2 3 4 4 5 6 6 7 8 9 9 9 ...
+```
+
 2. audio crackling
 
 You can solve this problem lowering the emulated CPU frequency and/or upgrading your PC.
