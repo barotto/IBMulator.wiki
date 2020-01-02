@@ -60,13 +60,18 @@ as I don't possess an Adaptive Sync monitor at this time.
 
 ### Frame judder
 
-This happens when some frames are repeated at regular intervals, eg:
+This happens when some VGA frames are repeated at regular intervals, eg:
 ```
 1 2 3 3 4 5 6 6 7 8 9 9 ...
 ```
+or are skipped, again at regular intervals:
+```
+1 2 4 5 7 8 10 11 ...
+```
 
 It is caused by your monitor refresh rate not being the same as the emulated VGA
-refresh rate, which is almost always the case.
+refresh rate (faster in the former example, slower in the latter),
+which is usually the case.
 
 It can be mitigated by a multi-buffered approach with some kind of frame
 blending, which is a technique used by some video players. Unfortunately
@@ -78,9 +83,9 @@ have such a monitor so I can't implement this solution in IBMulator.
 
 ### Video stuttering
 
-Video stuttering is when some frame of animation are missing, while some are repeated. For example:
+Video stuttering is when some frame of animation are missing at irregular intervals. For example:
 ```
-1 2 3 4 4 4 7 8 9 9 11 ...
+1 2 3 7 8 11 12 14 16 ...
 ```
 
 Assuming the emulator is well programmed, stuttering is usually caused by the GUI thread not being fast enough, maybe because your PC's GPU cannot keep up with some shader.
