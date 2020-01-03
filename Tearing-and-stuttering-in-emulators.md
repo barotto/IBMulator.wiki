@@ -50,10 +50,6 @@ explicitly enable v-sync in the program's options.
 V-sync can be enabled in IBMulator with the `[program]:vsync` ini option.
 When enabled it will add input latency.
 
-With a sufficiently high frame rate (thousands of FPS) screen tearing amount
-(the distance between two frames) is almost always less than a pixel and so
-invisible.
-
 A possible definitive and optimal solution would be using an Adaptive Sync
 monitor. Unfortunately I can't verify nor implement this solution in IBMulator
 as I don't possess an Adaptive Sync monitor at this time.
