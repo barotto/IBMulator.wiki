@@ -90,7 +90,7 @@ It can also happen when the emulated CPU cannot keep up with the emulated DOS pr
 
 ### Emulation stuttering
 
-Emulation stuttering is when the Machine emulation thread is not fast enough.
+Emulation stuttering is when the Machine emulation thread is not executed fast enough by your CPU.
 
 It manifests itself with:
 
