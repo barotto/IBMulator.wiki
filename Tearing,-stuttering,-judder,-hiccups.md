@@ -109,3 +109,7 @@ Sometimes you notice some hiccups in the animation at seemingly random intervals
 Random unevenness in animation could be caused by your OS, which interrupts the execution of the emulator to run some other program that has equal thread priority. This is especially apparent when your PC is under load.
 
 This phenomenon is completely unavoidable on common PCs and operating systems.
+
+### Chaos
+
+All the above conditions can happen at the same time, in which case you have a total mess.
