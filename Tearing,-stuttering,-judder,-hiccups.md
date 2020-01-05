@@ -21,11 +21,9 @@ add some latency.
 This method can be enabled in IBMulator with the `[program]:double_buffer` ini option.
 
 Another approach would be synchronizing the emulation and GUI threads and
-update the VGA image only at display end, when it's fully rendered. This method
-could introduce other problems that manifest themselves with lag and stuttering.
-
+update the VGA image only at display end, when it's fully rendered.
 Thread synchronization can be enabled in IBMulator with the `[program]:threads_sync`
-ini option, which is deprecated in favor of `[program]:double_buffer`.
+ini option.
 
 Yet another "solution" would be using a per-frame VGA rendering algorithm, where
 the full image is rendered only at display end, but many DOS games and demos
@@ -67,9 +65,9 @@ or are skipped, again at regular intervals (frame dropping):
 
 It is caused by your monitor refresh rate not being exactly the same as the emulated VGA
 refresh rate (faster in the former example, slower in the latter),
-which is usually the case.
+which is usually the case (please note the examples are exaggerated.)
 
-It can be mitigated by a multi-buffered approach with some kind of frame
+It can be mitigated by a buffered approach with some kind of frame
 interpolation, which is a technique used by some video players. Unfortunately
 this method is difficult to use on real-time interactive applications like
 emulators as it would introduce a substantial amount of lag.
@@ -103,3 +101,11 @@ It manifests itself with:
 2. audio crackling
 
 You can solve this problem lowering the emulated CPU frequency and/or upgrading your PC.
+
+### Random hiccups
+
+Sometimes you notice some hiccups in the animation at seemingly random intervals that is not caused by any of the reasons already explained.
+
+Random unevenness in animation could be caused by your OS, which interrupts the execution of the emulator to run some other program that has equal thread priority. This is especially apparent when your PC is under load.
+
+This phenomenon is completely unavoidable on common PCs and operating systems.
