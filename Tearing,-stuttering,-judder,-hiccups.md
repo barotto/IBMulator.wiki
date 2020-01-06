@@ -81,6 +81,7 @@ Video stuttering is when some frame of animation are missing at irregular interv
 ```
 1 2 3 x x x 7 8 x x 11 12 x 14 x 16 ...
 ```
+_x = frame that is rendered by the VGA thread but not presented by the GUI_
 
 Assuming the emulator is well programmed, stuttering is usually caused by the GUI thread not being fast enough, maybe because your PC's GPU cannot keep up with some shader.
 
@@ -104,11 +105,11 @@ You can solve this problem lowering the emulated CPU frequency and/or upgrading 
 
 ### Random hiccups
 
-Sometimes you notice some hiccups in the animation at seemingly random intervals that is not caused by any of the reasons already explained.
+Sometimes you notice some hiccups in the animation at seemingly random intervals, maybe just a repeated frame, that is not caused by any of the reasons already explained.
 
-Random unevenness in animation could be caused by your OS, which interrupts the execution of the emulator to run some other program that has equal thread priority. This is especially apparent when your PC is under load.
+Random unevenness in animation could be caused by your OS, which interrupts the execution of the emulator to run some other program that has equal or greater priority. This is especially apparent when your PC is under load.
 
-This phenomenon is completely unavoidable on common PCs and operating systems.
+This phenomenon is completely unavoidable on common PCs and operating systems. You are at the mercy of the kernel's scheduler.
 
 ### Chaos
 
