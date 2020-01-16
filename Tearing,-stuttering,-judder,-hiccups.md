@@ -18,12 +18,8 @@ add some latency.
 
 [[images/tearing.png]]
 
-This method can be enabled in IBMulator with the `[program]:double_buffer` ini option.
-
 Another approach would be synchronizing the emulation and GUI threads and
 update the VGA image only at display end, when it's fully rendered.
-Thread synchronization can be enabled in IBMulator with the `[program]:threads_sync`
-ini option.
 
 Yet another "solution" would be using a per-frame VGA rendering algorithm, where
 the full image is rendered only at display end, but many DOS games and demos
@@ -44,9 +40,6 @@ compositor is v-synched and/or triple-buffered.
 Some O.S. disable v-sync and/or triple-buffering when the program is put in full
 screen mode, so you can potentially suffer from screen tearing, unless you
 explicitly enable v-sync in the program's options.
-
-V-sync can be enabled in IBMulator with the `[program]:vsync` ini option.
-When enabled it will add input latency.
 
 A possible definitive and optimal solution would be using an Adaptive Sync
 monitor. Unfortunately I can't verify nor implement this solution in IBMulator
@@ -114,3 +107,10 @@ This phenomenon is completely unavoidable on common PCs and operating systems. Y
 ### Chaos
 
 All the above conditions can happen at the same time, in which case you have a total mess.
+
+### IBMulator
+
+In IBMulator various techniques are used to counter tearing, depending on the value of the `[gui]:framecap` ini setting:
+  * `vga`: VSync is disabled, emulation and GUI threads sync is enabled, VGA buffering is disabled
+  * `vsync`: VSync is enabled, threads sync is disabled, VGA buffering is enabled
+  * `no`: VSync is disabled, threads sync is disabled, VGA buffering is enabled
