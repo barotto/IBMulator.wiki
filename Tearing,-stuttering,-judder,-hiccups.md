@@ -3,14 +3,14 @@ A multithreaded emulator has multiple sources of screen tearing and stuttering.
 By multithreaded I mean an emulator that has at least 2 main threads: a machine
 emulation thread (CPU and I/O devices - VGA, disk interfaces, etc.) and a
 GUI thread (the main user interface). It can have other workers (e.g. for audio
-rendering) or sub-threads (multithreaded CPU and/or devices), but for the sake
-of this discussion I'll consider only the main 2.
+rendering) or sub-threads (video recording compression, multithreaded CPU and/or devices, ...),
+but for the sake of this discussion I'll consider only the main 2.
 
 ### Emulation related screen tearing
 
 This kind of screen tearing is caused when the emulation and GUI threads are
-de-synchronized, the VGA device is emulated with a per-scanline method, and the
-VGA image buffer is displayed directly by the GUI.
+de-synchronized, the VGA device is emulated with a timed per-scanline rendering method,
+and the VGA image buffer is displayed directly by the GUI.
 
 This kind of tearing can be fixed with an intermediate buffer that is updated
 by the emulation thread only after the VGA image is fully rendered. This will
@@ -22,7 +22,7 @@ Another approach would be synchronizing the emulation and GUI threads and
 update the VGA image only at display end, when it's fully rendered.
 
 Yet another "solution" would be using a per-frame VGA rendering algorithm, where
-the full image is rendered only at display end, but many DOS games and demos
+the full image is rendered only at CRT "display end", but many DOS games and demos
 that depend on scanline effects would have graphical glitches.
 Currently IBMulator employs a per-scanline rendering method for every video mode
 below 480p.
@@ -34,7 +34,7 @@ It happens when the GUI updates the VGA video frame and your monitor is still
 displaying the previous one. This is the common case of tearing and it can
 affect every program, not just emulators.
 
-Usually this is not a problem, at least for windowed programs, as the O.S.
+Usually this is not a problem, at least for windowed programs, as the OS's
 compositor is v-synched and/or triple-buffered.
 
 Some O.S. disable v-sync and/or triple-buffering when the program is put in full
