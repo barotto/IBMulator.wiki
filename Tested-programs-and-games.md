@@ -41,6 +41,7 @@ This is a list of tested programs and their emulation state.
 	Where in the World is Carmen Sandiego? (Deluxe Edition)
 	Wing Commander
 	Xenon 2: Megablast
+	The Rocketeer *
 
 	CheckIt 3.0
 	CheckIt 4.1
@@ -51,8 +52,7 @@ This is a list of tested programs and their emulation state.
 	PC-DOS 4.01
 	Spinrite 2 v1.1
 	Superscape VGA Benchmark v1.0
+	Linux 2.0.30
 
 ## Working with some problems
 	MS Windows 3.0 (386 mode bug, see issue #19)
-	MS Windows 3.1 (386 mode bug, see issue #20)
-	The Rocketeer * (issue #9, fixed on master branch)
