@@ -7,3 +7,11 @@ PS/1 floppy drives use an inverted convention for the disk change line, so this 
 ```
 floppy=thinkpad
 ```
+
+or you can set:
+
+```
+[drives]
+fdc_mode=pc/at
+```
+in ibmulator.ini, but this would render the fdd unusable in DOS.
