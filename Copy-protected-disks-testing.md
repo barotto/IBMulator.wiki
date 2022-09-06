@@ -11,3 +11,4 @@ California Games | HLS Duplication | RB | KryoFlux (.raw) to HFE | 286@10 | Work
 Ultima III Exodus (Trilogy version) | XELOK/XEMAG | IA | KryoFlux (.raw) to HFE | 286@10 | Working
 Rambo III | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) to HFE | 286@10 | Working
 Marble Madness (booter) | EA IBM Interlock | RB | KryoFlux (.raw) to HFE | 286@10 | Fail
+Bubble Ghost | ? | RB | TeleDisk (.td0) | 286@10 | Working
