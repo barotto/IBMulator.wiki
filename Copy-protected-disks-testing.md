@@ -1,5 +1,6 @@
 Working = program loaded successfully  
-Fail = program failed to pass the copy protection check
+Fail = program failed to pass the copy protection check  
+Image source = the site the image has been downloaded from
 
 Title | Copy protection | Image source | Image format | Test CPU | Result
 ------|-----------------|--------------|--------------|----------|-------
