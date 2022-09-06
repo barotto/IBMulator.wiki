@@ -16,3 +16,6 @@ Ultima III Exodus (Trilogy version) | XELOK/XEMAG | IA | KryoFlux (.raw) to HFE 
 Rambo III | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) to HFE | 286@10 | Working
 Marble Madness (booter) | EA IBM Interlock | RB | KryoFlux (.raw) to HFE | 286@10 | Fail
 Bubble Ghost | ? | RB | TeleDisk (.td0) | 286@10 | Working
+Space Quest II: Vohaul's Revenge (2.0F) | Softguard SUPERLoK 2.0.3 | RB | KryoFlux (.raw) 720K to HFE | 286@10 | Working
+Lemmings | Rob Northen copylock | RB | KryoFlux (.raw) 360K to HFE | 286@10 | Working
+Lemmings | Rob Northen copylock | RB | KryoFlux (.raw) 720K to HFE | 286@10 | Fail
