@@ -1,3 +1,6 @@
+Working = program loaded successfully  
+Fail = program failed to pass the copy protection check
+
 Title | Copy protection | Image source | Image format | Test CPU | Result
 ------|-----------------|--------------|--------------|----------|-------
 Operation Wolf | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) to HFE | 286@10 | Working
