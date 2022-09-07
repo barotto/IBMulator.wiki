@@ -19,7 +19,7 @@ The Blues Brothers | A001prot | IA | Supercard (.scp) to HFE | 386@20 | Pass
 F-15 Strike Eagle II | MPS Protection 2 | IA | Supercard (.scp) to HFE | 386@20 | Pass
 Arkanoid (Taito) | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) 360K to HFE | 286@10 | Fail
 Arkanoid II: Revenge of Doh | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) 720K to HFE | 286@10 | Fail
-Bubble Bobble | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) 360K to HFE | 286@10,386@20 | Fail
+Bubble Bobble | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) 360K to HFE | 286@10, 386@20 | Fail
 Bubble Bobble | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) 720K to HFE | 286@10 | Fail
 California Games | HLS Duplication | RB | KryoFlux (.raw) to HFE | 286@10 | Pass
 Ultima III Exodus (Trilogy version) | XELOK/XEMAG | IA | KryoFlux (.raw) to HFE | 286@10 | Pass
