@@ -1,8 +1,15 @@
 Pass = program passed the copy protection check and loaded successfully  
-Fail = program failed to pass the copy protection check  
+Fail = program failed to pass the copy protection and reported so to the user (eg. "key disk not found")
 Image source = the site the image has been downloaded from
 
 All conversions from KryoFlux and Supercard formats made with HxCFloppyEmulator utility.
+
+Possible causes of the "Fail" result:
+* defective source image
+* inadequate intermediate disk format (eg. HFE doesn't support weak bits)
+* buggy/incomplete flux, FDC, and/or CPU emulation
+* buggy image conversion program
+* timings problems related to the protection scheme (eg. older systems may rely on slow CPUs)
 
 Title | Copy protection | Image source | Image format | Test CPU | Result
 ------|-----------------|--------------|--------------|----------|-------
@@ -24,3 +31,5 @@ Lemmings | Rob Northen copylock | RB | KryoFlux (.raw) 720K to HFE | 286@10 | Fa
 Bad Dudes (booter) | HLS Duplication | RB | KryoFlux (.raw) to HFE | 286@10 | Pass
 Paperboy | ? | RB | KryoFlux (.raw) 360K to HFE | 286@10 | Fail
 Paperboy | ? | RB | KryoFlux (.raw) 720K to HFE | 286@10 | Fail
+Boulder Dash | ? | RB | KryoFlux (.raw) to HFE | 286@10 | Pass
+Boulder Dash II | ? | RB | KryoFlux (.raw) to HFE | 286@10 | Fail
