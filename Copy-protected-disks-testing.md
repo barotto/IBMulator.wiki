@@ -33,3 +33,4 @@ Paperboy | ? | RB | KryoFlux (.raw) 360K to HFE | 286@10 | Fail
 Paperboy | ? | RB | KryoFlux (.raw) 720K to HFE | 286@10 | Fail
 Boulder Dash | ? | RB | KryoFlux (.raw) to HFE | 286@10 | Pass
 Boulder Dash II | ? | RB | KryoFlux (.raw) to HFE | 286@10 | Fail
+Spitfire Ace (booter) | ? | RB | KryoFlux (.raw) to HFE (even tracks) | 286@10 | Pass
