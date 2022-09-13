@@ -1,22 +1,24 @@
+This is a list of tests of copy-protected disk images done with IBMulator 0.15
+
+All conversions from KryoFlux and SuperCard images to intermediate formats loadable by IBMulator made with HxCFloppyEmulator utility.
+
 Pass = program passed the copy protection check and loaded successfully  
-Fail = program failed to pass the copy protection and reported so to the user (eg. "key disk not found")
+Fail = program failed to pass the copy protection and reported so to the user (eg. "key disk not found")  
 Image source = the site the image has been downloaded from
 
-All conversions from KryoFlux and Supercard formats made with HxCFloppyEmulator utility.
-
 Possible causes of the "Fail" result:
-* defective source image
+* defective source disk image
 * inadequate intermediate disk format (eg. HFE doesn't support weak bits)
 * buggy/incomplete flux, FDC, and/or CPU emulation
-* buggy image conversion program
 * timings problems related to the protection scheme (eg. older systems may rely on slow CPUs)
+* buggy disk image conversion program
 
 Title | Copy protection | Image source | Image format | Test CPU | Result
 ------|-----------------|--------------|--------------|----------|-------
 Operation Wolf | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) to HFE | 286@10 | Pass
 Leisure Suit Larry 1 | Softguard SUPERLoK 2.0.3 | IA | KryoFlux (.raw) to HFE | 286@10 | Pass
-The Blues Brothers | A001prot | IA | Supercard (.scp) to HFE | 386@20 | Pass
-F-15 Strike Eagle II | MPS Protection 2 | IA | Supercard (.scp) to HFE | 386@20 | Pass
+The Blues Brothers | A001prot | IA | SuperCard (.scp) to HFE | 386@20 | Pass
+F-15 Strike Eagle II | MPS Protection 2 | IA | SuperCard (.scp) to HFE | 386@20 | Pass
 Arkanoid (Taito) | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) 360K to HFE | 286@10 | Fail
 Arkanoid II: Revenge of Doh | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) 720K to HFE | 286@10 | Fail
 Bubble Bobble | Softguard SUPERLoK 2.x/3.x | RB | KryoFlux (.raw) 360K to HFE | 286@10, 386@20 | Fail
