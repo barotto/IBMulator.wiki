@@ -53,6 +53,7 @@
 | Space Quest I: Roger Wilco in the Sarien Encounter  | 1991  | Sierra On-Line, Inc.  | 286  | ☑  | ☑ | |
 | Space Quest IV: Roger Wilco and the Time Rippers  | 1991  | Sierra On-Line, Inc.  | 286  | ☑  | ☑ | |
 | Space Quest V: The Next Mutation  | 1993  | Sierra On-Line, Inc.  | 286  | ☐  | ☑ | |
+| Stunt Driver  | 1990  | Spectrum Holobyte, Inc.  | 286   | ☐  | ☑ | |
 | Stunt Island  | 1992  | Walt Disney Computer Software, Inc.  | 286   | ☐  | ☑ | |
 | The Treehouse  | 1991  | Brøderbund Software, Inc.  | 286  | ☑  | ☑ | |
 | Trump Castle II  | 1991  | Capstone Software  | 286  | ☑  | ☐  | covfefe |
