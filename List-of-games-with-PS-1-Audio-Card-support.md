@@ -24,7 +24,7 @@
 | Joe Montana Football   | 1990  | SEGA of America, Inc.  | 286  | ☑  | ☐ | Only Model 2011 |
 | King’s Quest V: Absence Makes the Heart Go Yonder!  | 1990  | Sierra On-Line, Inc.  | 286  | ☑  | ☑ | |
 | King’s Quest VI: Heir Today, Gone Tomorrow  | 1992  | Sierra On-Line, Inc.  | 286  | ☑  | ☑ | |
-| Leather Goddesses of Phobos! 2: Gas Pump Girls Meet the Pulsating Inconvenience from Planet X  | 1992  | Activision, Inc.  | 286  | ☑  | ☑ | |
+| Leather Goddesses of Phobos! 2: Gas Pump Girls Meet the Pulsating Inconvenience from Planet X  | 1992  | Infocom, Inc.  | 286  | ☑  | ☑ | |
 | Leisure Suit Larry 1: In the Land of the Lounge Lizards  | 1991  | Sierra On-Line, Inc.  | 286  | ☑  | ☑ | |
 | Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work  | 1991  | Sierra On-Line, Inc.  | 286  | ☑  | ☑ | |
 | Leisure Suit Larry 6: Shape Up or Slip Out!   | 1993  | Sierra On-Line, Inc.  | 286  | ☑   | ☑ | |
